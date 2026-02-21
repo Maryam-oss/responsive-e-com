@@ -1,66 +1,46 @@
-# Responsive E-Commerce Website
+# ShopEase - React E-Commerce Frontend
 
-A responsive front-end e-commerce web application built using **HTML5**, **CSS3**, and **Bootstrap 5**.  
-This project demonstrates a complete e-commerce user flow with clean UI design, responsive layouts, and multiple pages, without using any backend or database.
+A modern, responsive e-commerce frontend built with React.js and Bootstrap 5.
 
----
+## Project Overview
+This project is a conversion of a static HTML e-commerce site into a fully functional React application. It features a dynamic product system, a working cart, and a professional admin dashboard.
 
-## 📌 Project Overview
+## Pages Implemented
+- **Home**: Hero section and featured products.
+- **Products**: Complete catalog with filtering and search capabilities.
+- **Product Details**: Dynamic page showing detailed information for each product.
+- **Cart**: Shopping cart with quantity management and total calculation.
+- **Login**: User authentication page.
+- **Admin Dashboard**: Professional dashboard with sales stats and product management.
 
-The Responsive E-Commerce Website is designed to simulate a real-world online shopping platform.  
-It focuses on front-end development concepts such as layout structuring, responsiveness, reusable UI components, and user navigation flow.
+## Technologies Used
+- **React.js**: Functional components and Hooks (`useState`, `useParams`).
+- **React Router DOM**: Dynamic routing and navigation.
+- **Bootstrap 5**: Responsive layout and UI components.
+- **Bootstrap Icons**: Vector icons for the UI.
+- **Vite**: Modern frontend build tool.
 
-All functionalities are **UI-based only**, as the project does not include backend logic or database integration.
+## Folder Structure
+```
+src/
+ ├── components/       # Reusable UI components (Navbar, Footer, etc.)
+ ├── pages/            # Page-level components
+ ├── data/             # Static product data
+ ├── App.jsx           # Main application logic and routing
+ ├── main.jsx          # Application entry point
+ └── index.css         # Global styles
+public/
+ └── images/           # Product images
+```
 
----
-
-## 🛠️ Technologies Used
-
-- HTML5  
-- CSS3  
-- Bootstrap 5  
-- Basic JavaScript (for UI toggling only)
-
----
-
-## 📄 Pages Implemented
-
-- **Home Page** – Landing page with navigation  
-- **Products Page** – Displays all available products using Bootstrap cards  
-- **Product Detail Pages** – Individual detail page for each product  
-- **Cart Page** – Shows selected products with quantity and total (UI only)  
-- **Login / Signup Page** – Toggle-based authentication UI  
-- **Admin Dashboard** – Admin panel UI with sidebar, stats, and table  
-
----
-
-## 🎯 Features
-
-- Fully responsive design (Mobile, Tablet, Desktop)
-- Clean and consistent Bootstrap navbar across all pages
-- Product listing with images, price, and view buttons
-- Individual product detail pages
-- Shopping cart UI with quantity controls and total summary
-- Login & Signup toggle using simple JavaScript
-- Admin dashboard UI for management demonstration
-- Organized folder structure and clean code
-
-
----
-
-## ⚠️ Important Note
-
-This project is **front-end only**.  
-All cart, login, and admin functionalities are implemented as **UI demonstrations** without backend processing.
-
-
----
-
-## ✅ Conclusion
-
-This project demonstrates a complete front-end e-commerce structure with a focus on responsiveness, UI/UX design, and clean coding practices using HTML, CSS, and Bootstrap.
-
-
-You can add screenshots here to better showcase your UI:
-
-
+## Steps to Run
+1. **Clone the repository** (if applicable)
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+4. **Open your browser** at the URL provided by Vite (usually `http://localhost:5173`).
